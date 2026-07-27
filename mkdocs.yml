@@ -7,6 +7,7 @@ site_description: >-
 # old example.invalid placeholder would have told crawlers the real page lives somewhere
 # that does not exist. Correct this if Pages ever moves or a custom domain appears.
 site_url: ""
+repo_url: https://github.com/shbunder/van_den_bergh_family_tree
 edit_uri: ""
 
 # NOT the default "site/". That directory is source — it holds site/labels.json, the

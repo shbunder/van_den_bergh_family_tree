@@ -70,7 +70,7 @@ record from this tree:
 
 ```markdown
 ---
-id: cornelius_vdb
+id: vandenbergh_cornelius_1823
 name: Cornelius Van den Bergh
 surname: Van den Bergh
 sex: m
@@ -83,7 +83,7 @@ death:
 confidence: sup
 line: van-den-bergh
 spouses:
-  - id: joanna_e_jacobs
+  - id: jacobs_joanna_1826
     name: Joanna Elisabetha Jacobs
     confidence: sup
     source: tree-jesske13
@@ -144,7 +144,7 @@ adding a generation on top of them.
 right. A bare id is accepted when you write one by hand:
 
 ```yaml
-father: victor_vdb
+father: vandenbergh_victor_1882
 ```
 
 …but `uv run tools/build.py` writes it out in full, so records on disk always state what a
@@ -152,7 +152,7 @@ link is worth. Anything you put there yourself is kept:
 
 ```yaml
 father:
-  id: victor_vdb
+  id: vandenbergh_victor_1882
   confidence: sup
   source: tree-jesske13
   note: one member tree, no act read
@@ -337,6 +337,8 @@ in one request.
 
 Nothing else is JavaScript. The person records are Markdown and the config is JSON, so
 `data/` can be read by any tool — `jq`, grep, another language — without running anything.
+
+**Repository:** <https://github.com/shbunder/van_den_bergh_family_tree>
 
 Code is MIT; data and documentation are CC BY 4.0 ([LICENSE-DATA](LICENSE-DATA)).
 [CONTRIBUTING.md](CONTRIBUTING.md) states the bar for adding a person.

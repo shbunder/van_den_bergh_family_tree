@@ -58,7 +58,7 @@ not a new grandparent line still belongs under whichever of those four lines it 
   came back negative**, and what the next frontier is. The negatives are the part that saves
   the next pass.
 - A NOT PROVEN verdict is recorded as a named frontier in the person's prose, and **no link
-  is created**. `cornelius_vdb` is the model: it names the act that would settle it and where
+  is created**. `vandenbergh_cornelius_1823` is the model: it names the act that would settle it and where
   that act sits, and draws nothing.
 - A correction to an earlier conclusion is retracted explicitly, with the reasoning, and
   every record it touched is fixed. Never quietly overwrite a claim — the retraction is the

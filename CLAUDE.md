@@ -99,7 +99,7 @@ wrong person**, and at scale a bad link is unfindable later. Each rule is a sect
    read. `sup` = one member tree, unverified. `fam` = family testimony. `unk` = to
    research. Downgrading is always allowed; upgrading needs a document.
 4. **A strong lead is not a link** — *unless the link says so itself.* Record a bare lead
-   in the person's `note` as a named frontier (`cornelius_vdb` is the model). A link you are
+   in the person's `note` as a named frontier (`vandenbergh_cornelius_1823` is the model). A link you are
    willing to draw on one identifier is written as a block with `confidence: asm`, its
    `source`, and a `note` saying which identifier it rests on and which is still missing.
    An `asm` link is **evidence for nothing** — the scorer cannot see it, so it can never

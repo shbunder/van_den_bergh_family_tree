@@ -65,7 +65,7 @@ State one of three, with reasons:
 - **NOT PROVEN** — plausible, insufficient. Say exactly what single document would settle
   it. This is the right verdict far more often than it feels like, and the handling is:
   record it as a named frontier in the person's prose, and do **not** create the link.
-  `cornelius_vdb` is the model — his record states exactly which act would break the wall and
+  `vandenbergh_cornelius_1823` is the model — his record states exactly which act would break the wall and
   where it sits, and draws no link it cannot carry.
 
 When you are unsure, the answer is NOT PROVEN. An empty branch is honest and recoverable; a

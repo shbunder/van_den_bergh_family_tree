@@ -1,5 +1,19 @@
 {
-  "harvests": [],
+  "harvests": [
+    {
+      "id": "place-herselt",
+      "query": {
+        "name": "*",
+        "eventplace": "Herselt",
+        "country_code": "be"
+      },
+      "date": "2026-07-27",
+      "found": 8340,
+      "mentions": 4000,
+      "complete": false,
+      "acts": 4000
+    }
+  ],
   "population": {
     "be": 30168306,
     "counted": "2026-07-27"
