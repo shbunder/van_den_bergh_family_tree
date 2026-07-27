@@ -1,0 +1,15 @@
+FamilyTree.person({
+  id: "joanna_c_vanespen",
+  name: "Joanna Catharina Van Espen",
+  dates: "1794–1832",
+  born: "1794",
+  died: "1832",
+  confidence: "sup",
+  role: "Josephus Guilielmus’s mother",
+  branch: "DeHaes",
+  father: "petrus_vanespen",
+  mother: "joanna_m_debie",
+  spouse: { name: "Joannes Franciscus De Haes" },
+  links: [{ title: "Geneanet — Agnes van Herck tree (Paula’s ancestors)", url: "https://gw.geneanet.org/jesske13?lang=nl&m=A&n=de+haes&p=maria+paula&t=T&v=6" }],
+  note: "Mother of Josephus Guilielmus De Haes; married Joannes Franciscus De Haes. Her parents were Petrus Van Espen (1769–1814) and Joanna Maria De Bie (1761–1839).",
+});

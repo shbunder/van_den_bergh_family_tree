@@ -1,0 +1,15 @@
+FamilyTree.person({
+  id: "josephus_g_dehaes",
+  name: "Josephus Guilielmus De Haes",
+  dates: "1826–1895",
+  born: "1826",
+  died: "1895",
+  confidence: "sup",
+  role: "Henricus De Haes’s father",
+  branch: "DeHaes",
+  father: "joannes_f_dehaes",
+  mother: "joanna_c_vanespen",
+  spouse: { name: "Joanna Catharina Van Casteren" },
+  links: [{ title: "Geneanet — Agnes van Herck tree (Paula’s ancestors)", url: "https://gw.geneanet.org/jesske13?lang=nl&m=A&n=de+haes&p=maria+paula&t=T&v=6" }],
+  note: "Henricus De Haes’s father; married Joanna Catharina Van Casteren (b. 1828). His parents were Joannes Franciscus De Haes (1794–1877) and Joanna Catharina Van Espen (1794–1832).",
+});

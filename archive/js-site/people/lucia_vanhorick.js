@@ -1,0 +1,15 @@
+FamilyTree.person({
+  id: "lucia_vanhorick",
+  name: "Lucia Van Horick",
+  dates: "1773–1849",
+  born: "1773",
+  died: "1849",
+  confidence: "sup",
+  role: "Anna Barbara’s mother",
+  branch: "VanDenBergh",
+  father: "joannes_f_vanheurck",
+  mother: "barbara_dehoef",
+  spouse: { name: "Petrus Cornelis" },
+  links: [{ title: "Geneanet — Agnes van Herck tree (Franciscus’s ancestors)", url: "https://gw.geneanet.org/jesske13?lang=nl&m=A&n=van+den+bergh&p=franciscus&t=T&v=6" }],
+  note: "Mother of Anna Barbara Cornelis; married Petrus Cornelis. Her parents were Joannes Franciscus Van Heurck (1738–1809) and Barbara De Hoef (1745–1785). Van Horick and Van Heurck are the same name.",
+});

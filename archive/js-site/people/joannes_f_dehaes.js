@@ -1,0 +1,15 @@
+FamilyTree.person({
+  id: "joannes_f_dehaes",
+  name: "Joannes Franciscus De Haes",
+  dates: "1794–1877",
+  born: "1794",
+  died: "1877",
+  confidence: "sup",
+  role: "Josephus Guilielmus’s father",
+  branch: "DeHaes",
+  father: "joannes_dehaes",
+  mother: "maria_t_vaneldere",
+  spouse: { name: "Joanna Catharina Van Espen" },
+  links: [{ title: "Geneanet — Agnes van Herck tree (Paula’s ancestors)", url: "https://gw.geneanet.org/jesske13?lang=nl&m=A&n=de+haes&p=maria+paula&t=T&v=6" }],
+  note: "Father of Josephus Guilielmus De Haes; married Joanna Catharina Van Espen. His parents were Joannes De Haes (b. 1760) and Maria Theresia Van Eldere (1752–1821). The deepest De Haes in the direct male line here.",
+});

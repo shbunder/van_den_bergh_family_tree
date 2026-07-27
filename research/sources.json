@@ -1,0 +1,281 @@
+{
+  "_comment": [
+    "Two levels, because they answer different questions.",
+    "",
+    "  sites — the base venues. 'Have we searched Geneanet for this person at all?'",
+    "  pages — the specific trees, collections and documents inside a site that were",
+    "          actually opened. 'Which pages have ever yielded anything, and what?'",
+    "",
+    "A page always names its site. Registering both is what lets the strategist ask",
+    "'which venues are untouched' and 'which pages pay off' as separate questions.",
+    "",
+    "Add a source the moment it is discovered — tools/research.py refuses to log a",
+    "search against anything unregistered, because a venue searched but never",
+    "registered is one the next pass cannot know about.",
+    "",
+    "sites.kind:   archive | index | obituary | cemetery | family | web",
+    "sites.access: open | login | paywall | offline | mixed — how to reach it, not how",
+    "              good it is.",
+    "pages.kind:   tree | record | collection | index-page",
+    "pages.yielded: what actually came out of it. null means nothing yet, or untried.",
+    "pages.confidence (records): doc | sup | fam, matching the person records.",
+    "",
+    "THE GEOGRAPHY THIS TREE NEEDS, because every venue below is judged against it.",
+    "Begijnendijk and Betekom are VLAAMS-BRABANT, arrondissement Leuven; Herselt, one",
+    "commune north, is ANTWERPEN — the Van den Bergh line crosses that provincial",
+    "border at Cornelius (b. Herselt 1823), so a search scoped to one province has not",
+    "covered this family. Sint-Truiden is LIMBURG, arrondissement Hasselt. Vlaams-",
+    "Brabant is the best-indexed province in the free venues, which is the single",
+    "most useful fact in this file."
+  ],
+
+  "sites": [
+    {
+      "id": "agatha",
+      "kind": "archive",
+      "title": "Rijksarchief AGATHA — Belgian State Archives search robot",
+      "url": "https://agatha.arch.be/",
+      "access": "login",
+      "covers": "Belgian civil and parish registers by commune and year, with scans. The primary route to 19th-century Belgian acts.",
+      "note": "Go straight to commune + year + act number; 19th-c. acts are handwritten but formulaic, and the parents are named in the opening lines ('zoon/dochter van … en …'). For this tree the relevant depots are Leuven (Begijnendijk, Betekom, Aarschot), Antwerpen/Beveren (Herselt) and Hasselt (Sint-Truiden). Publicity: births open at 100 years, marriages 75, deaths 50 — so the 1948 Begijnendijk marriage is public and the 1949 birth is not.",
+      "capabilities": ["name-index", "image-read"]
+    },
+    {
+      "id": "search-arch",
+      "kind": "archive",
+      "title": "Rijksarchief search portal",
+      "url": "https://search.arch.be/",
+      "access": "offline",
+      "covers": "Scanned civil registers by commune and year; sibling portal to AGATHA.",
+      "capabilities": ["name-index", "image-read"],
+      "note": "RETIRED. search.arch.be now redirects to an end-of-life notice and is replaced by agatha.arch.be. Act links in the harvested Open Archives corpus still point here, so they must be translated: a search.arch id like HUBRA_00221638_0 is HUVLB_HUBRA_00221638_0 on AGATHA, or the act can be found by searching name + commune + year."
+    },
+    {
+      "id": "familysearch",
+      "kind": "index",
+      "title": "FamilySearch",
+      "url": "https://www.familysearch.org/",
+      "access": "login",
+      "covers": "Belgian civil and church registration, with act images.",
+      "note": "Deeper than AGATHA or Ancestry for Belgium, and it is where the 1948 Begijnendijk marriage act of Franciscus Van den Bergh and Maria Paula De Haes was read. Try it before concluding an act is unindexed.",
+      "capabilities": ["name-index", "image-read", "full-text"]
+    },
+    {
+      "id": "geneanet",
+      "kind": "index",
+      "title": "Geneanet",
+      "url": "https://www.geneanet.org/",
+      "access": "mixed",
+      "covers": "Member-submitted trees plus an indexed record collection. The member trees are the main lever on a 19th-century frontier — and every documented generation in this tree above Staf currently rests on one of them.",
+      "capabilities": ["name-index", "tree", "image-read"]
+    },
+    {
+      "id": "ancestry",
+      "kind": "index",
+      "title": "Ancestry",
+      "url": "https://www.ancestry.com/",
+      "access": "paywall",
+      "covers": "Brabant and Antwerpen civil-registration indexes, searchable province-wide.",
+      "capabilities": ["name-index", "image-read"]
+    },
+    {
+      "id": "myheritage",
+      "kind": "index",
+      "title": "MyHeritage",
+      "url": "https://www.myheritage.com/",
+      "access": "paywall",
+      "covers": "Indexed Belgian civil registration, plus member family trees with automatic Smart Matches against your own uploaded tree.",
+      "note": "The free/paid boundary matters for planning: SMART MATCHES against other members' trees are FREE to read — names, relationships and counts all visible. RECORD MATCHES are not: the field values are replaced server-side with decoy strings behind a Data subscription. Treat record matches as a TARGETING LIST — they say which document exists for whom, and Belgian civil acts can then be pulled free from AGATHA or FamilySearch. Never work around the redaction.",
+      "capabilities": ["name-index", "tree"]
+    },
+    {
+      "id": "openarch",
+      "kind": "index",
+      "title": "Open Archives (openarch.nl) — open-data aggregator, Netherlands/Belgium/France",
+      "url": "https://www.openarchieven.nl/",
+      "access": "open",
+      "covers": "About 30 million Belgian person-mentions: the Familiekunde Vlaanderen and Doodsprentjes.be bidprentjes and rouwbrieven, the heemkring collections, and the Rijksarchief civil acts transcribed by the Demogen volunteers. Coverage is uneven by province — and it is uneven in this tree's FAVOUR: Vlaams-Brabant has indexed civil acts with full parent roles, which is exactly where Begijnendijk and Betekom sit.",
+      "note": "The only venue in this registry with a free, unauthenticated API, so it is harvested rather than searched: tools/harvest.py pulls acts once and keeps them, and every frontier is then answered against the local corpus. Records carry structured roles — Vader, Moeder, Kind, Bruidegom, Bruid, Vader van de bruid — so a parent link is a field rather than prose, and each act links to its scan and to its search.arch.be page. Throttled to 4 requests a second; the harvester goes slower. START HERE on every frontier, before any logged-in venue.",
+      "capabilities": ["api", "name-index"]
+    },
+    {
+      "id": "netradyle",
+      "kind": "index",
+      "title": "Netradyle — dépouillement d'actes d'état civil et de registres paroissiaux (Cercle Historique de Perwez)",
+      "url": "https://www.netradyle.be/actes/",
+      "access": "open",
+      "covers": "1,353,989 indexed acts for Namur, Liège, Hainaut, Brabant wallon, Luxembourg and VLAAMS-BRABANT: 721,862 births/baptisms, 181,589 marriages, 381,148 deaths/burials. Mostly 1500-1912. Runs on ExpoActes 3.2.4. Free and completely unauthenticated — the login is for administrators only, so everything here is reproducible without a session.",
+      "capabilities": ["name-index"],
+      "note": "HOW TO QUERY WITHOUT A BROWSER, all plain GET: tables are /actes/tab_naiss.php, /actes/tab_mari.php and /actes/tab_deces.php with ?args=<Commune>,<SURNAME>. Commune strings are the venue's own, not the modern name — check the commune list before reading a nil result as a miss. Tables page at 100 rows with &pg=2, and there is NO 'next' link, so a 100-row table is a truncated one and must be paged or it silently reads as complete. THE ASYMMETRY THAT MATTERS: birth detail pages carry the father's forename and the mother's full name; MARRIAGE detail pages carry only the two spouses' names and the date — no parents. So this venue can corroborate a parent link from a birth but can never substitute for reading a marriage act. Index-level throughout, with visible transcription noise — sup, never doc."
+    },
+    {
+      "id": "fv-dataindexen",
+      "kind": "index",
+      "title": "Familiekunde Vlaanderen — dataindexen (indices en klappers)",
+      "url": "https://dataindexen.familiekunde-vlaanderen.be/",
+      "access": "open",
+      "covers": "Familiekunde Vlaanderen's regional documentation centres, in four collections: the TOTAALINDEX OP DE OUDE PAROCHIEREGISTERS (baptism, marriage and burial indexes per parish, arrondissement by arrondissement), the COD Centrum Oostende Databank, FV-KEMPEN, and Regio Mandelleie, plus klappers on genealogical books.",
+      "capabilities": ["name-index"],
+      "note": "THE ROUTE TO THE PRE-1796 LAYER, where civil registration does not exist and where this tree's Jacobs, Van Goolen, Van Houtvinck, Van Heurck, Van Espen and Van Calster people sit. FV-KEMPEN is the collection to check first: Begijnendijk, Betekom, Aarschot and Herselt sit on the Brabant/Kempen edge. Read the static 'Lijst van bewerkte parochies' page first — it is plain HTML, needs no session, and says which parishes and which year ranges are actually done. INTERFACE: a legacy PHP site; the arrondissement links call gotoDB2(db, table) which sets two hidden fields and submits a form, so it needs real clicks rather than an injected script."
+    },
+    {
+      "id": "fs-fulltext",
+      "kind": "index",
+      "title": "FamilySearch full-text search (machine-read unindexed images)",
+      "url": "https://www.familysearch.org/search/full-text",
+      "access": "login",
+      "covers": "Machine transcription of image collections that were never name-indexed: notarial deeds, militia and military registers, land and court records. Reaches back beyond civil registration and beyond most parish indexing. The catalogue is organised as province x record type with a date span each — 'Brabant, Eigendommen, 1273-1964', 'Antwerpen, Rechtsgang, 0190-1995', and the same shape for Migraties, Religieus, Woonplaatsen, Militaire dienst and Biografieen.",
+      "capabilities": ["full-text", "image-read"],
+      "note": "Reaches the pre-1796 half of a Flemish tree by searching the manuscript itself. Search by surname alone and read the snippets, then OPEN THE PAGE — the snippets run adjacent surnames together and get dates and places wrong. LIMITATION: it is a discovery tool, not a lookup. Multi-word queries are ORed rather than phrased, and the collection and year filters are a dynamic widget that resists scripting. It will tell you a family is present in a body of records; it will not hand you one named person's document. WARNING for this tree specifically: 'Van den Bergh' is far too common to search here by name alone — always pair it with a commune, and expect to page."
+    },
+    {
+      "id": "vvf",
+      "kind": "index",
+      "title": "Familiekunde Vlaanderen (VVF)",
+      "access": "mixed",
+      "covers": "Flemish marriage indexes; the layer beneath several Geneanet trees.",
+      "capabilities": ["name-index"]
+    },
+    {
+      "id": "jammart",
+      "kind": "obituary",
+      "title": "jammart.be — doodsprentjes",
+      "url": "https://www.jammart.be/",
+      "access": "open",
+      "covers": "~100,000 scanned memorial cards (bidprentjes).",
+      "note": "Memorial cards name parents and children and sit OUTSIDE the civil-registration publicity rules — which makes them the key to the 20th-century walls this tree is stuck behind: Maria Claes (d. 2013), Lambert Claes (d. 1981/82) and Maria Heiremans. Match on place, never on surname alone.",
+      "capabilities": ["name-index"]
+    },
+    {
+      "id": "inmemoriam",
+      "kind": "obituary",
+      "title": "inmemoriam.be (Mediahuis)",
+      "url": "https://www.inmemoriam.be/",
+      "access": "open",
+      "covers": "Digitised Belgian obituary notices. Mediahuis publishes Het Nieuwsblad and Gazet van Antwerpen, so Brabant and Limburg coverage is better here than at the coast.",
+      "note": "Maria Claes died 24 Dec 2013, which is inside the digitised window — this is a live lead, not a formality.",
+      "capabilities": ["name-index"]
+    },
+    {
+      "id": "ingedachten",
+      "kind": "obituary",
+      "title": "ingedachten.be / DELA",
+      "url": "https://www.ingedachten.be/",
+      "access": "open",
+      "covers": "Funeral-home obituary notices.",
+      "capabilities": ["name-index"]
+    },
+    {
+      "id": "grafzerkje",
+      "kind": "cemetery",
+      "title": "Grafzerkje.be",
+      "url": "https://www.grafzerkje.be/",
+      "access": "open",
+      "covers": "Belgian gravestone and cemetery records.",
+      "note": "Franciscus Van den Bergh (d. 1997) and Maria Paula De Haes (d. 2020) are both buried at Begijnendijk — a stone gives a death date to the day, which is a second identifier where only a year is held.",
+      "capabilities": ["name-index"]
+    },
+    {
+      "id": "heemkring-begijnendijk",
+      "kind": "web",
+      "title": "Local history circles — Begijnendijk, Betekom, Aarschot, Herselt, Sint-Truiden",
+      "access": "open",
+      "covers": "Heemkringen and their published parish transcriptions, parenteel booklets and village histories. A Flemish commune usually has more of this in print than online in any index.",
+      "note": "Untried. This is where a Van den Bergh parenteel for Herselt/Betekom would surface if one exists — and Cornelius (b. Herselt 1823) is the wall a parenteel would break.",
+      "capabilities": ["full-text"]
+    },
+    {
+      "id": "web",
+      "kind": "web",
+      "title": "Standalone published genealogies",
+      "access": "open",
+      "covers": "Parenteel documents and family sites published outside the big platforms.",
+      "capabilities": ["full-text"]
+    },
+    {
+      "id": "family",
+      "kind": "family",
+      "title": "The family itself",
+      "access": "offline",
+      "covers": "Testimony, memorial cards, photographs and papers held by relatives. The book about Maria 'Paula' De Haes is here.",
+      "note": "The only key to the sealed 20th-century links, and the decisive move on the Claes/Heiremans wall rather than more online searching: a DIRECT DESCENDANT MAY REQUEST a relative's birth, marriage or death certificate at any age, whatever the publicity rule says. Lambert Claes's death act and his marriage act to Maria Heiremans are both obtainable that way, and each names a set of parents.",
+      "capabilities": ["testimony"]
+    }
+  ],
+
+  "pages": [
+    {
+      "id": "tree-jesske13",
+      "site": "geneanet",
+      "kind": "tree",
+      "title": "jesske13 (Agnes van Herck)",
+      "url": "https://gw.geneanet.org/jesske13",
+      "covers": "The Begijnendijk / Betekom families: Van den Bergh, De Haes, Jacobs, Van Goolen, Van Houtvinck, Van Heurck, Van Espen, Van Calster, Pardon, Peeters.",
+      "yielded": "Every generation in this tree above Staf, on both paternal lines — the Van den Bergh male line to Cornelius (b. Herselt 1823) and the De Haes male line to Joannes (b. ~1760), with the collateral surnames reaching the 1730s. One person's compilation, so `sup` throughout: it is a lead to the acts, not a substitute for reading them."
+    },
+    {
+      "id": "tree-jesske13-vdb-ancestors",
+      "site": "geneanet",
+      "kind": "index-page",
+      "title": "jesske13 — ancestor chart of Franciscus Van den Bergh (6 generations)",
+      "url": "https://gw.geneanet.org/jesske13?lang=nl&m=A&n=van+den+bergh&p=franciscus&t=T&v=6",
+      "covers": "The paternal ancestor fan for Franciscus Van den Bergh.",
+      "yielded": "The Jacobs, Van Goolen, Van Houtvinck, Van Woensel, Van Heurck, De Hoef and Cornelis generations, 1735 onwards."
+    },
+    {
+      "id": "tree-jesske13-dehaes-ancestors",
+      "site": "geneanet",
+      "kind": "index-page",
+      "title": "jesske13 — ancestor chart of Maria Paula De Haes (6 generations)",
+      "url": "https://gw.geneanet.org/jesske13?lang=nl&m=A&n=de+haes&p=maria+paula&t=T&v=6",
+      "covers": "The maternal ancestor fan for Maria Paula De Haes.",
+      "yielded": "The De Haes line to Joannes (b. ~1760), plus Van Espen, De Bie, Van Calster, Heremans, Van Eldere and Van Casteren."
+    },
+    {
+      "id": "fs-1948-begijnendijk",
+      "site": "familysearch",
+      "kind": "record",
+      "title": "Marriage act — Franciscus Van den Bergh & Maria Paula De Haes, Begijnendijk, 10 July 1948",
+      "confidence": "doc",
+      "covers": "The civil marriage of Staf's parents. Marriages open to the public at 75 years, so this act is consultable.",
+      "yielded": "The marriage date and place, and the `doc` confidence on both spouses. NOT YET RE-READ under this toolchain: the act names both sets of parents and their communes, which would upgrade four parent links from `sup` to `doc` in one reading. That is the cheapest documented win on the board."
+    },
+    {
+      "id": "agatha-begijnendijk",
+      "site": "agatha",
+      "kind": "collection",
+      "title": "AGATHA — Begijnendijk & Betekom civil registers",
+      "url": "https://agatha.arch.be/",
+      "covers": "Births, marriages and deaths for Begijnendijk and Betekom, Vlaams-Brabant, from 1796.",
+      "yielded": null
+    },
+    {
+      "id": "agatha-betekom-marriages",
+      "site": "agatha",
+      "kind": "record",
+      "title": "Betekom marriage register 1843–1880 — act no. 8 of 12 May 1852, Cornelius Van den Bergh & Joanna Elisabetha Jacobs",
+      "covers": "The marriage that sits directly below the deepest wall in the male line.",
+      "yielded": "The date, place and act number are held from the member tree. THE ACT ITSELF HAS NOT BEEN READ — and a Belgian marriage act names both spouses' parents, so reading it is what would name Cornelius's father and mother. This is the single most valuable open lead in the tree."
+    },
+    {
+      "id": "agatha-herselt",
+      "site": "agatha",
+      "kind": "collection",
+      "title": "AGATHA — Herselt civil registers (province of Antwerpen)",
+      "url": "https://agatha.arch.be/",
+      "covers": "Births, marriages and deaths for Herselt, where Cornelius Van den Bergh was born on 11 March 1823.",
+      "yielded": null,
+      "note": "A different province from the rest of this tree, and therefore a different depot and a different provincial index. A search scoped to Vlaams-Brabant misses it entirely."
+    },
+    {
+      "id": "agatha-sint-truiden",
+      "site": "agatha",
+      "kind": "collection",
+      "title": "AGATHA — Sint-Truiden civil registers (Limburg)",
+      "url": "https://agatha.arch.be/",
+      "covers": "The Claes and Heiremans commune.",
+      "yielded": null,
+      "note": "Everything wanted here is inside the publicity wall — Lambert Claes died 1981/82, Maria Heiremans was born in the early 1920s. The route is a descendant's request through `family`, not this index."
+    }
+  ]
+}
