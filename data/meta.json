@@ -1,7 +1,7 @@
 {
   "_comment": "Where the tree starts. `roots` is a list for the forest case; the first is where the explorer opens. This tree has one root — Jan — because objective 1 is his ancestry. Confidence codes are data; their human labels are in site/.",
   "roots": [
-    "jan"
+    "vandenbergh_jan_1979"
   ],
   "defaultSource": "family",
   "confidence": [

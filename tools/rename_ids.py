@@ -15,7 +15,7 @@ by machine, with a check afterwards that nothing dangles.
 WHAT IT WILL NOT DO. It never rewrites prose. 55 current ids are also ordinary words —
 `alphonsus` is an id and a forename, `bossin` is an id and a surname — so a text
 substitution would corrupt the sentences describing the evidence while looking like it
-worked. Only exact structured positions and `[[bracketed]]` links are touched, and anything
+worked. Only exact structured positions and ``[[…]]`` links are touched, and anything
 left pointing at a dead id is reported at the end rather than guessed at.
 """
 

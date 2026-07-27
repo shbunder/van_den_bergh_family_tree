@@ -12,7 +12,7 @@ source: tree-jesske13
 url: https://gw.geneanet.org/jesske13?n=van+den+bergh&oc=0&p=franciscus&type=fiche
 accessed: 2026-07-22
 evidences:
-  - franciscus_vdb
+  - vandenbergh_franciscus_1922
 ---
 
 The portrait attached to Franciscus Van den Bergh in Agnes van Herck's Geneanet tree,

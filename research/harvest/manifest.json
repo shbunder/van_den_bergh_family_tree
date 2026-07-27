@@ -1,3 +1,7 @@
 {
-  "harvests": []
+  "harvests": [],
+  "population": {
+    "be": 30168306,
+    "counted": "2026-07-27"
+  }
 }

@@ -12,7 +12,7 @@ source: tree-jesske13
 url: https://gw.geneanet.org/jesske13?n=de+haes&oc=0&p=maria+paula&type=fiche
 accessed: 2026-07-22
 evidences:
-  - maria_dehaes
+  - dehaes_maria_1925
 ---
 
 The portrait attached to Maria Paula De Haes in Agnes van Herck's Geneanet tree, carried

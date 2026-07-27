@@ -17,7 +17,7 @@ artifacts and two config files pointing at them. So renaming is done by machine,
 one of those, in one pass. What is deliberately NOT done is a text substitution: 55 ids are
 also ordinary words (`alphonsus` is an id and a forename, `bossin` is an id and a surname),
 so replacing them in prose would quietly corrupt the sentences that describe the evidence.
-Only exact structured positions and `[[bracketed]]` links are touched.
+Only exact structured positions and ``[[…]]`` links are touched.
 """
 
 from __future__ import annotations
