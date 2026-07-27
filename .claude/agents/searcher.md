@@ -68,7 +68,7 @@ uv run tools/research.py log --person <id> --site <site> [--page <page>] \
 ```
 
 Rule 7 in CLAUDE.md says why this matters. What is particular to you is **being specific**:
-"191 hits, none born 1876", "wrong region — Pajottenland, not Zaventem" and "hit the monthly
+"191 hits, none born 1823", "wrong province — Antwerpen, not Vlaams-Brabant" and "hit the monthly
 cap" point at three different next moves, and "not found" points at none. `--scope` says how
 far the search reached: "West-Vlaanderen and Brabant province-wide, both spellings" closes
 something; a miss with no scope closes far more than it earned.

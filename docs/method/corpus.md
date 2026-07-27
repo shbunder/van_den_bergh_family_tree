@@ -2,8 +2,8 @@
 
 ## The inversion
 
-The search strategy that got this tree to three hundred people does not reach ten
-thousand, and the reason is structural rather than a matter of effort.
+The search strategy that gets a tree to a few hundred people does not reach ten thousand,
+and the reason is structural rather than a matter of effort.
 
 **The unit of work was wrong.** A search is *person-indexed* — one query, one person. A
 record is *event-indexed*. A marriage act is a single document naming six people, four of
@@ -112,7 +112,7 @@ frequency cut-off, because a cut-off can be tuned past them.
 The corpus is also the population count. Agreement on *Janssens* and agreement on
 *Schalandrijn* are not the same evidence, and only a population can say by how much.
 
-The subtlety that cost this project a correction: **a harvest is filtered to the surname
+The subtlety that cost a correction when it was found: **a harvest is filtered to the surname
 it was run for**, so counting rarity inside the harvest makes every harvested surname
 look common — exactly inverting the truth. Rarity is therefore measured against the
 venue's total holdings where that figure is known, and only against the harvest when it

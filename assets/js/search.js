@@ -1,14 +1,14 @@
 // Searching the tree.
 //
 // Places are not a field of their own — they live inside the free-text dates,
-// born and died strings ("1879 Evergem – 1943 Oostende"), so a search for a town
+// born and died strings ("1823 Herselt – 1863 Betekom"), so a search for a town
 // has to look across everything rather than at one column.
 
 (function () {
 
 // Lowercases and strips accents, keeping a map from each folded character back to
 // the character it came from, so a match can be highlighted in the original text.
-// Also builds a whitespace-free variant, so "dekeyser" finds "De Keyser".
+// Also builds a whitespace-free variant, so "dehaes" finds "De Haes".
 function fold(text) {
   const loose = [];
   const looseMap = [];

@@ -23,9 +23,11 @@
     const search = FT.createSearch(tree);
     const { meta, people } = tree;
 
-    // "Renée & Léon Bundervoet" rather than the surname twice. The names come from the
-    // records, not from the markup, so a page cannot go on naming somebody the data no
-    // longer calls the root.
+    // Two roots sharing a surname are titled once — "Renée & Léon Bundervoet" rather than
+    // the surname twice. This tree has one root and takes the simple branch, but the code
+    // stays because `meta.roots` is a list and a forest is the case it is a list for. The
+    // names come from the records, not from the markup, so a page cannot go on naming
+    // somebody the data no longer calls the root.
     const rootIds = (meta.roots?.length ? meta.roots : [meta.root]).filter(id => people[id]);
     const surname = people[rootIds[0]].surname;
     const shared = surname && rootIds.every(id => people[id].surname === surname);

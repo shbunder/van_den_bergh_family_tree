@@ -148,7 +148,7 @@ FamilyTree.createRenderer = function ({ people, lineages, groups }, kin, i18n) {
       : '';
   };
 
-  // "Renée's great-grandmother", not "Great-grandmother" — a relation is a fact about
+  // "Jan's great-grandmother", not "Great-grandmother" — a relation is a fact about
   // a pair, so the other half of the pair has to be in it. Everywhere else on the page
   // labels are read against the person in focus; this one is read against the root,
   // and the only way to tell them apart is to say so.

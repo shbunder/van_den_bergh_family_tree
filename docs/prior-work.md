@@ -59,14 +59,19 @@ the Antwerp district, 1846–1920, from population registers and vital registrat
 Its sampling design is the most useful idea in the whole literature for anyone who wants
 Flanders but cannot have it at once: **take every surname beginning `COR`, plus everyone
 who shared a household with them.** That preserves household and kin structure inside the
-sample instead of truncating it, which a geographic or chronological slice would not. It
-is very close to this project's third objective — *connect all Bundervoets* — arrived at
-independently and for the same reason.
+sample instead of truncating it, which a geographic or chronological slice would not. It is very close to the *connect every family of one surname* objective the sibling
+project carries, arrived at independently and for the same reason. This tree does not
+carry that objective — it has two, both of them about one person's kin — but the sampling
+idea still applies to it sideways: the way to reach Jan's blood relatives is to take a
+commune's records whole and keep the households intact, not to pull one ancestor at a
+time.
 
 A **West-Flemish Demographic Database** covering 239 communities, 1600–1910, is
 referenced in this literature; the [Quetelet Center at UGent](https://www.queteletcenter.ugent.be/en/databases/lokstat/)
-is the place to pursue it, along with LOKSTAT. That is this project's exact region and
-period, and checking it before harvesting more is simply cheaper than re-deriving it.
+is the place to pursue it, along with LOKSTAT. The period is right for this tree and the
+region is not — West-Vlaanderen, where the sibling project sits; this one is Vlaams-Brabant
+and Limburg. What to look for here is the equivalent for Brabant, and LOKSTAT itself is
+national.
 
 ### The Intermediate Data Structure (IDS)
 

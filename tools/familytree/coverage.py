@@ -7,15 +7,26 @@ frontiers", which is a maximum-coverage problem and is solved greedily. Picking 
 shallowest frontier and fetching whatever answers it leaves the other five people in
 the same document unread.
 
-WHICH FAMILIES ARE NOT YET CONNECTED. Objective 3 — connect all Bundervoets — is a
-connected-components problem plus link prediction between the components. The tree
-knows its own components; the corpus holds the clusters that are not in it yet. What
-has never existed is a queue ranking the PAIRS by how joinable they look.
+WHICH FAMILIES ARE NOT YET CONNECTED. Connected components, plus link prediction between
+them. The tree knows its own components; the corpus holds the clusters that are not in it
+yet. What has never existed is a queue ranking the PAIRS by how joinable they look.
 
-WHERE THE TREE FOLDS BACK ON ITSELF. In a coastal Flemish commune the same families
-recur, so an ancestor reached by two different paths is expected rather than alarming —
-but it has to be visible, because it means the ancestor count does not double every
-generation, and the architecture is sized against an assumption that it does.
+    This was written for the sibling project's third objective — *connect every family of
+    one surname into a forest* — and THIS TREE DOES NOT CARRY THAT OBJECTIVE. It has two,
+    both of them about one person's kin. So `research.py components` will normally report
+    a single component here, and that is the expected answer rather than a finding.
+
+    It still earns its place, for objective 2. A commune harvest turns up households the
+    tree does not hold, and this is what ranks them by how joinable they look to the
+    families it does — which is how an ancestor's sibling and that sibling's descendants
+    get found. Read a second component as "a family the corpus knows and we have not
+    connected", not as "a branch of the Van den Berghs we have lost".
+
+WHERE THE TREE FOLDS BACK ON ITSELF. In a rural Flemish commune the same families recur,
+so an ancestor reached by two different paths is expected rather than alarming — but it
+has to be visible, because it means the ancestor count does not double every generation,
+and the architecture is sized against an assumption that it does. Begijnendijk and Betekom
+are small and adjacent, so expect this tree to fold.
 """
 
 from __future__ import annotations
