@@ -25,4 +25,4 @@ sources:
   - tree-jesske13-dehaes-ancestors
 ---
 
-1787). The surname is also written Van Calster.
+The surname is also written Van Calster.

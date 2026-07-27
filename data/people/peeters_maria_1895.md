@@ -26,4 +26,4 @@ sources:
   - tree-jesske13
 ---
 
-Maria Paula (“Paula”) De Haes’s mother. Married Felix De Haes; widowed in 1933. 1861) and Joanna Coleta Pelgrims (b. 1864). Brings the Peeters name into the tree.
+Married Felix De Haes; widowed in 1933. Brings the Peeters name into the tree.

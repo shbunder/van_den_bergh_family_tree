@@ -27,4 +27,4 @@ sources:
   - tree-jesske13-dehaes-ancestors
 ---
 
-1760) and Maria Theresia Van Eldere (1752–1821). The deepest De Haes in the direct male line here.
+The deepest De Haes in the direct male line here.

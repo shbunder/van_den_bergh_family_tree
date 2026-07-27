@@ -26,5 +26,3 @@ sources:
   - tree-jesske13
   - tree-jesske13-dehaes-ancestors
 ---
-
-1828).

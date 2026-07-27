@@ -32,4 +32,4 @@ sources:
   - fs-1948-begijnendijk
 ---
 
-Also written Frans. A landbouwer (farmer) of Begijnendijk; born there 17 April 1922, died and buried there 1997. Married Maria Paula De Haes in Begijnendijk on 10 July 1948 — Staf, born in Begijnendijk on 30 January 1949, is their son. A photograph survives in the Geneanet record (saved in assets/media).
+Also written Frans. A landbouwer (farmer) of Begijnendijk; born there 17 April 1922, died and buried there 1997. Married Maria Paula De Haes in Begijnendijk on 10 July 1948 — Staf, born in Begijnendijk on 30 January 1949, is their son. A photograph survives in the Geneanet record, kept as the artifact `franciscus-vdb-portrait` — it moved out of `assets/` in the port, because a photograph of a named person is a fact about him.

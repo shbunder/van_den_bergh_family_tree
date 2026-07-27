@@ -26,4 +26,4 @@ sources:
   - tree-jesske13
 ---
 
-Felix De Haes’s father, of the Begijnendijk area. Married Ursula Van den Eynde. 1828).
+Felix De Haes’s father, of the Begijnendijk area. Married Ursula Van den Eynde.

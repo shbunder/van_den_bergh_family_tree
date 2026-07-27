@@ -26,4 +26,4 @@ sources:
   - tree-jesske13
 ---
 
-Franciscus’s mother. Married Victor Augustus Van den Bergh.
+Married Victor Augustus Van den Bergh.

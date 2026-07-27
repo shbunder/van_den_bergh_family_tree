@@ -28,4 +28,4 @@ sources:
   - tree-jesske13
 ---
 
-1780). Brings the Jacobs line into the tree — it runs deep in Agnes van Herck’s tree (to the 1600s).
+Brings the Jacobs line into the tree — it runs deep in Agnes van Herck’s tree (to the 1600s).

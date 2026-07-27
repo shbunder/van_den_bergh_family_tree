@@ -26,4 +26,4 @@ sources:
   - tree-jesske13
 ---
 
-Maria Paula (“Paula”) De Haes’s father, of Begijnendijk; died young, in 1933, aged about 40. Married Maria Juliana Peeters (1895–1963). 1857).
+Maria Paula (“Paula”) De Haes’s father, of Begijnendijk; died young, in 1933, aged about 40. Married Maria Juliana Peeters (1895–1963).

@@ -32,4 +32,4 @@ sources:
   - fs-1948-begijnendijk
 ---
 
-Known in the family as “Paula”, and the subject of a book. Born in Begijnendijk on 1 November 1925, died and buried there in 2020, aged 95. Married Franciscus Van den Bergh in Begijnendijk on 10 July 1948. Surname is De Haes (not De Haas). The book about her remains the source to consult for more photographs and her own recollections.
+Known in the family as “Paula”, and the subject of a book. Born in Begijnendijk on 1 November 1925, died and buried there in 2020, aged 95. Married Franciscus Van den Bergh in Begijnendijk on 10 July 1948. Her parents were Felix De Haes (1893–1933) and Maria Juliana Peeters (1895–1963); she was the youngest of six. Surname is De Haes (not De Haas). The book about her remains the source to consult for more photographs and her own recollections.
