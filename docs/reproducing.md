@@ -45,8 +45,8 @@ uv run tools/harvest.py bulk <archive>      # a WHOLE archive in one request —
 uv run tools/harvest.py oai <archive>       # a whole archive at 150 acts a request
 uv run tools/harvest.py replay              # re-fetch the corpus the manifest describes
 uv run tools/harvest.py frontiers           # pull the acts the queue is asking for
-uv run tools/harvest.py surname Bundervoet  # every Belgian record for one surname
-uv run tools/harvest.py place Oostende      # every Belgian record for one commune
+uv run tools/harvest.py surname Mommens       # every Belgian record for one surname
+uv run tools/harvest.py place Begijnendijk    # every Belgian record for one commune
 uv run tools/harvest.py status              # what is held, and what is missing
 uv run tools/link.py <person>               # what the held acts say about them
 uv run tools/identify.py "<name>" --birth … # is this person already in the tree?
